@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Store replenishment (synthetic)</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#1b1f24}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left}.n{color:#555;font-size:13px}</style>
+<h1>DC to store allocation under a supply disruption</h1>
+<p class=n>Invented network: 1 DC, 8 stores, 30 SKUs, 26 weeks. Supplier lead time triples for orders placed in days 50 to 89. Identical demand in every run.</p>
+<table><tr><th>Allocation rule when DC is short</th><th>Overall fill</th><th>Worst store fill</th><th>Store spread</th><th>Store stockout days</th></tr><tr><td>first come</td><td>88.6%</td><td>81.7%</td><td>10.1 pts</td><td>4,903</td></tr><tr><td>fair share</td><td>89.2%</td><td>88.4%</td><td>1.3 pts</td><td>4,809</td></tr><tr><td>neediest first</td><td>88.7%</td><td>85.0%</td><td>5.9 pts</td><td>4,865</td></tr></table>
+<p>On day 95, just after the disruption (first-come run), the transfer rule suggests 5 store-to-store moves (donors above 7 days of cover keep 4; receivers below 1 day are topped up to 4). That is 27 units in total: with order-up-to replenishment, stores hold little surplus, so rebalancing is a minor lever next to the allocation rule.</p>
+<p class=n>Limits: invented demand and costs, one DC, no capacity limits, no transport cost, rules are simple and untuned.</p>
